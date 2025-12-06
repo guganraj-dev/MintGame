@@ -1,0 +1,84 @@
+# ============================================================
+# Common .gitignore for Node.js, React Native, Android, iOS, and macOS
+# ============================================================
+# Learn more: https://www.atlassian.com/git/tutorials/saving-changes/gitignore
+# ============================================================
+
+# Node artifact files
+node_modules/
+dist/
+build/
+
+# Compiled Java class files
+*.class
+
+.cxx/
+# Kotlin
+.kotlin/
+
+# Compiled Python bytecode
+*.py[cod]
+
+# Log files
+*.log
+logs/
+
+# CocoaPods (iOS)
+Pods/
+**/Pods/
+
+# Package files
+*.jar
+
+# Gradle
+.gradle/
+
+# Maven
+target/
+
+# JetBrains IDE
+.idea/
+
+# Test reports
+TEST*.xml
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Application bundles
+*.app
+*.exe
+*.war
+
+# Large media files
+*.mp4
+*.tiff
+*.avi
+*.flv
+*.mov
+*.wmv
+
+# Environment files
+.env
+.env.*
+.xcode.env.local
+
+# Lock files
+package-lock.json
+yarn.lock
+*-lock.json
+*.lock
+
+# Versioning file
+version.properties
+
+# Yarn (PnP and Berry)
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
